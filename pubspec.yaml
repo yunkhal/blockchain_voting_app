@@ -1,0 +1,47 @@
+name: blockchain_voting
+description: "A blockchain-based voting Flutter project."
+publish_to: 'none' # Private package, not published to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.8.1 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  provider: ^6.1.2
+  shared_preferences: ^2.2.2  
+
+  # File system helper for exporting CSV/JSON
+  path_provider: ^2.0.15
+
+  # Database
+  sqflite: ^2.3.0
+  path: ^1.9.0
+
+  # Crypto hashing
+  crypto: ^3.0.3
+
+  # Cupertino icons for iOS styling
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  # Example of adding assets (uncomment and edit if needed)
+  # assets:
+  #   - images/
+  
+  # Example of adding fonts (uncomment and edit if needed)
+  # fonts:
+  #   - family: Schyler
+  #     fonts:
+  #       - asset: fonts/Schyler-Regular.ttf
+  #       - asset: fonts/Schyler-Italic.ttf
+  #         style: italic
